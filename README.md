@@ -34,7 +34,6 @@ Esse projeto não tem o comprotimento de escalar para um caso real. Portanto, el
 - Adicionar .env com as chaves necessárias:
 
 ```.env
-SPRING_PROFILES_ACTIVE=dev
 POSTGRES_DB=java-alunos
 POSTGRES_TEST_DB=java_alunos_db
 POSTGRES_USER=nome_do_usuario
